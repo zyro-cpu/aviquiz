@@ -12,6 +12,8 @@
 @media(max-width:520px){.grid2{grid-template-columns:1fr}.hero{padding:22px}.hero:after{font-size:100px;right:-12px;top:38px}.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{display:none}.topbar{margin-bottom:14px}.top-actions .btn{padding:9px 10px}.quizbox{padding:19px}.section-head{margin-top:20px}}
 .plan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}.plan-card{display:flex;flex-direction:column;gap:12px}.plan-card.featured{border-color:#9cbff5;box-shadow:var(--shadow)}.plan-price{font-size:34px;font-weight:780;letter-spacing:-1px}.plan-price small{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:0}.plan-card ul{padding-left:20px;color:var(--muted);flex:1}.plan-card button:disabled{cursor:default;opacity:.7}@media(max-width:800px){.plan-grid{grid-template-columns:1fr}}
 html{scroll-behavior:auto!important}.page,.page.active,.nav,.nav.active{animation:none!important;transition:none!important}
+
+html,body{scroll-behavior:auto!important}.page{transition:none!important;animation:none!important}.page:not(.active){display:none!important}
 </style>
 <link rel="manifest" href="/aviquiz/manifest.json">
 <link rel="apple-touch-icon" href="/aviquiz/aviquiz-icon-192.png">
@@ -59,7 +61,7 @@ html{scroll-behavior:auto!important}.page,.page.active,.nav,.nav.active{animatio
   <div class="eyebrow">KNOWLEDGE CHECK</div><h1 class="heading">Quiz practice</h1><p class="sub">Choose an answer. Learn from every question.</p>
   <div class="quizbox">
     <div class="quiztop"><span id="quizCategory">Aircraft basics</span><span id="quizCount">Question 1 of 7</span></div><div class="progress" style="margin-top:13px"><span id="quizProgress" style="width:14.29%"></span></div>
-    <h2 class="question" id="questionText">Loading question…</h2><div class="answers" id="answers"></div><div class="feedback" id="feedback"></div>
+    <h2 class="question" id="questionText"></h2><div class="answers" id="answers"></div><div class="feedback" id="feedback"></div>
     <div class="quizbottom"><span class="muted" id="quizScore">Score: 0</span><button class="btn primary" id="nextBtn" onclick="nextQuestion()" disabled>Next question →</button></div>
   </div>
   <div style="text-align:center"><button class="btn ghost" onclick="showPage('home')">← Back to overview</button></div>
