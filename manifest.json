@@ -1,0 +1,25 @@
+
+{
+  "id": "/aviquiz/",
+  "name": "Aviquiz",
+  "short_name": "Aviquiz",
+  "description": "Learn aviation, practise flight knowledge and play aviation quizzes.",
+  "start_url": "/aviquiz/",
+  "scope": "/aviquiz/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "/aviquiz/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/aviquiz/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
